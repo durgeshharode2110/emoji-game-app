@@ -1,0 +1,92 @@
+.Emoji-game-bg{
+  background:linear-gradient(to bottom, #9796f0 , #fbc7d4);
+  height:100vh;
+}
+.game-logo{
+    height: 30px;
+    width: 30px;
+}
+.nav-bar-section{
+  background:linear-gradient( to right, #6a59ff ,#fbc7d4);
+  display: flex;
+  padding-left: 100px;
+  padding-right: 100px;
+  display: flex;
+  justify-content: space-between;
+}
+.game-logo-section{
+  display: flex;
+  align-items: center;
+}
+.emoji-game-hading{
+  color:#ffffff;
+  font-size: 20px;
+  font-family: 'roboto';
+}
+.score-text{
+  color: #ffffff;
+  font-size: 20px;
+  font-family: 'roboto';
+  margin-left: 10px;
+}
+.score-section{
+    display: flex;
+    align-items: center;
+}
+.emoji-container{
+  display: flex;
+  flex-direction: row;
+flex-wrap: wrap;
+padding: 100px;
+list-style: none;
+}
+.result-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.result-display{
+  background-color:   #ffffff30 ;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  width:70%;
+  align-self: center;
+  margin-top:50px
+}
+.result-heading{
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: bold;
+  font-family:'roboto';
+}
+.score-heading{
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: bold;
+  font-family:'roboto';
+}
+.score{
+   color: #6a59ff;
+  font-size: 25px;
+  font-weight: bold;
+  font-family:'roboto';
+}
+.play-btn{
+  height:40px;width:120px;
+  border:none;
+  border-radius: 10px;
+  color:#3d3d3d;
+  font-size: 15px;
+  font-weight: bold;
+  background-color:  #ffce27;
+}
+.game-image{
+    height:400px;
+    width:300px;
+    margin-left:30px;
+}
+
